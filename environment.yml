@@ -1,0 +1,25 @@
+name: deteccion-defectos-obras
+channels:
+  - conda-forge
+  - pytorch
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - numpy<2
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - scikit-image
+  - pillow
+  - tqdm
+  - jupyterlab
+  - ipykernel
+  - pytorch
+  - torchvision
+  - opencv
+  - pip:
+      - ultralytics
+      - kaggle
+      - openai
+      - grad-cam
